@@ -1,0 +1,65 @@
+/* Mengatur gaya dasar halaman agar terlihat minimalis dan bersih */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #FAFAFA; /* Abu-abu sangat terang untuk latar belakang */
+    color: #333333; /* Abu-abu gelap untuk teks agar lebih nyaman dibaca daripada hitam pekat */
+    margin: 40px auto; /* Memberi jarak aman dari tepi layar */
+    max-width: 900px; /* Membatasi lebar maksimal agar tidak terlalu memanjang di layar besar */
+}
+
+h2 {
+    text-align: center;
+    color: #2C3E50; /* Biru dongker gelap untuk judul */
+    margin-bottom: 30px;
+}
+
+/* Styling Utama untuk Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse; /* Menggabungkan garis tabel agar menjadi satu garis tunggal (tidak double) */
+    background-color: #FFFFFF; /* Latar belakang tabel putih bersih */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.05); /* Memberikan bayangan sangat halus di belakang tabel */
+}
+
+/* Styling untuk Header Tabel (Baris paling atas) */
+th {
+    background-color: #E2E8F0; /* Abu-abu kebiruan terang untuk header */
+    color: #4A5568; 
+    padding: 16px; /* Jarak antara teks dan garis kotak (ruang nafas) */
+    text-align: center;
+    font-size: 16px;
+    border: 1px solid #CBD5E0; /* Warna garis yang lembut */
+}
+
+/* Styling untuk Data Tabel (Isi) */
+td {
+    padding: 20px;
+    border: 1px solid #CBD5E0;
+    vertical-align: top; /* Memastikan teks dan gambar selalu rata atas */
+}
+
+/* Styling khusus untuk gambar agar rapi dan proporsional */
+img {
+    width: 250px;
+    height: auto;
+    border-radius: 8px; /* Membuat sudut gambar sedikit melengkung (tidak lancip tajam) */
+    object-fit: cover;
+}
+
+/* Jarak antar paragraf di dalam deskripsi */
+.deskripsi p {
+    margin: 0 0 10px 0; /* Memberi jarak bawah tiap baris keterangan */
+    line-height: 1.5; /* Jarak antar baris teks agar tidak terlalu berdempetan */
+}
+
+/* Memberi efek tebal pada label seperti "Bahan:", "Rasa:" */
+.label {
+    font-weight: 600;
+    color: #2D3748;
+}
+
+.sumber {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #718096;
+}
